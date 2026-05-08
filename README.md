@@ -49,6 +49,7 @@ The application uses Redux Toolkit for state management and React Router for nav
 - Quantity increment/decrement
 
 - Remove item from cart
+
 - Checkout page with order summary
 - Search functionality using Redux state
 - Lazy loading using React.lazy and Suspense
