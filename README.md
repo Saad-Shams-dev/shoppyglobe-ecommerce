@@ -34,6 +34,7 @@ The application uses Redux Toolkit for state management and React Router for nav
 - Vite
 
 - Redux Toolkit
+
 - React Redux
 - React Router DOM
 - CSS
