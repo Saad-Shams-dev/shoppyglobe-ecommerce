@@ -45,6 +45,7 @@ The application uses Redux Toolkit for state management and React Router for nav
 - Dynamic product detail pages
 
 - Shopping cart functionality
+
 - Quantity increment/decrement
 - Remove item from cart
 - Checkout page with order summary
