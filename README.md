@@ -156,7 +156,6 @@ The application is fully responsive and works on:
 
 - Desktop
 - Tablet
-
 - Mobile devices
 
 ---
