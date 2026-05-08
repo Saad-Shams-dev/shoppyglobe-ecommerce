@@ -145,6 +145,7 @@ npm run build
 # Performance Optimization
 
 - React.lazy used for code splitting
+
 - Suspense used for fallback loading
 - Lazy loading implemented for components
 
