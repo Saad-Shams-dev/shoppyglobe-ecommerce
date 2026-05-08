@@ -30,7 +30,6 @@ The application uses Redux Toolkit for state management and React Router for nav
 # Tech Stack
 
 - React 18
-
 - Vite
 
 - Redux Toolkit
